@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+body {
+  background-color: black;
+}
+
+
+
+/* BOX-BORDER */
+.rainbow-border{
+  border: 5px solid transparent;
+  border-radius: 12px;
+  background:linear-gradient(black, black) padding-box,
+    conic-gradient(
+      red,orange,yellow,lime,cyan,blue,violet,red
+    ) border-box;
+  position: relative;
+  animation: rainbow-spin 3s linear infinite;
+}
+@keyframes rainbow-spin {
+  0% {
+    filter: hue-rotate(0deg);
+  }
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}

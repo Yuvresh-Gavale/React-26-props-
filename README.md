@@ -1,5 +1,3 @@
-# React-26-props
-<br>
 # Task-26 – React Card Layout Enhancement
 
 ## Project Overview
