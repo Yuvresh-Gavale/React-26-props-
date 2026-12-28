@@ -44,5 +44,8 @@ To create a production build:
 npm run build
 ```
 
+<br>
+live preview: https://reacttask26pro.netlify.app/
+
 ## Author
 Yuvresh Gavale
